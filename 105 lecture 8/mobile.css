@@ -1,0 +1,11 @@
+/* Mobile-specific styles */
+@media (max-width: 768px) {
+    /* Add your mobile styles here */
+    .nav {
+        flex-direction: column;
+    }
+    
+    .content-wrapper {
+        flex-direction: column;
+    }
+}
